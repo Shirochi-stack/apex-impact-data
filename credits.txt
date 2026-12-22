@@ -1,5 +1,14 @@
 APEX IMPACT
 City, vehicles, physics and sound designed for this game.
+
+Lilith • playable model adapted from Shinano by ぽんでろ / Ponderogen
+https://ponderogen.booth.pm/items/6106863
+Melty Long Wave Twin Tails by J & J STUDIO • white edition
+https://booth.pm/en/items/8695203
+ATTITUDE • The Royal Bunny by Libero Boutique, Shinano fitting
+https://liberoboutique.booth.pm/items/7635325
+Player rig, shader and motion adaptation for Apex Impact. The original artists retain their rights.
+The game data is for in-game use only. No rights to redistribute or reuse these assets are granted.
 Halgakos adapted from the creator's Plus Calculator adult character rig.
 Rebuilt wing and tail roots, shoulder capelet and armature adjustments in Blender.
 
