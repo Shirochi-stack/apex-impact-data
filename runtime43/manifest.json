@@ -174,16 +174,22 @@
       "hash": "110e4dd44165aed6a1d2be7bd1b0aec9da7fbece395f0ba3b6eda188d60e207d",
       "gzip": false
     },
-    "671f051bff01374345454f261027": {
-      "size": 3093484,
-      "bytes": 3093484,
-      "hash": "671f051bff01374345454f261027a7b1fa0090a41dbd49d17cb0aca3dfb66e26",
+    "987f06ee5922de0b4180a7bffbcd": {
+      "size": 4561682,
+      "bytes": 4561682,
+      "hash": "987f06ee5922de0b4180a7bffbcd741f62f1be04b514d9b71118a3e2622cc8c1",
       "gzip": false
     },
-    "98d7ee348c64b8dff6499a0d4390": {
-      "size": 10358778,
-      "bytes": 10358778,
-      "hash": "98d7ee348c64b8dff6499a0d43903be061e9236b37812386127f091d11114b3f",
+    "e8483413e9b3cde14829f8de749d": {
+      "size": 1288088,
+      "bytes": 1288088,
+      "hash": "e8483413e9b3cde14829f8de749d3f115a138f4d1af06eae824a382dcc505226",
+      "gzip": false
+    },
+    "6e78dd363704c1f588e6622d14d1": {
+      "size": 7660117,
+      "bytes": 7660117,
+      "hash": "6e78dd363704c1f588e6622d14d11a9954cbb8a391dd6cca8bbe16f7a16394fd",
       "gzip": false
     },
     "1ce23ea93ca7eb37d7b5707427e3": {
@@ -198,10 +204,46 @@
       "hash": "ba0b4fdb82873b29f65a5a8d39d8d6a3ac330afa26e187cde3f90f2a53b0147c",
       "gzip": false
     },
-    "1548917cf273ba2b2b94326b7a35": {
-      "size": 3615903,
-      "bytes": 3615903,
-      "hash": "1548917cf273ba2b2b94326b7a352f1970007c51c26317da6f33654eb36f080e",
+    "649beb070dc0d82b0d8c474bf512": {
+      "size": 4895914,
+      "bytes": 4895914,
+      "hash": "649beb070dc0d82b0d8c474bf512b4bfa3f60ecd2bc3e53ff4ca3a66b6e1d66b",
+      "gzip": false
+    },
+    "0a090971d028152d2dd2978a87d7": {
+      "size": 5055840,
+      "bytes": 5055840,
+      "hash": "0a090971d028152d2dd2978a87d742a06cbae92b627e6f85a48475fe68168c52",
+      "gzip": false
+    },
+    "23a1ebf595c1e361a3e23a25c689": {
+      "size": 4286551,
+      "bytes": 4286551,
+      "hash": "23a1ebf595c1e361a3e23a25c68991f45f6236f25090e62bd1f875b9e034092c",
+      "gzip": false
+    },
+    "5ac90b8c2bce404b2f9d142a8347": {
+      "size": 6105269,
+      "bytes": 6105269,
+      "hash": "5ac90b8c2bce404b2f9d142a8347d45a6e642d3591de4bf98eed836ce278c819",
+      "gzip": false
+    },
+    "f51dc545530c1f4f30bbd61b96bd": {
+      "size": 6133402,
+      "bytes": 6133402,
+      "hash": "f51dc545530c1f4f30bbd61b96bdf846f437453b4dc782a9eff309b3b88b06c4",
+      "gzip": false
+    },
+    "0656067968579f2a296f3043750e": {
+      "size": 7228852,
+      "bytes": 7228852,
+      "hash": "0656067968579f2a296f3043750e3520a8dcb157ebf72f78a219cc95b2a28b25",
+      "gzip": false
+    },
+    "7a57f772da0ba0c1086d59adc657": {
+      "size": 6669603,
+      "bytes": 6669603,
+      "hash": "7a57f772da0ba0c1086d59adc65711dedfea5dcf190fd1f18f6e9f6e61650a36",
       "gzip": false
     },
     "b06d13056c1276a4f232a76fcde2": {
@@ -210,16 +252,16 @@
       "hash": "b06d13056c1276a4f232a76fcde274adf46672cfc7486cd7b2b82cd72fa7b86d",
       "gzip": false
     },
-    "6fef33e5a8f4cb5303b40a41c8e2": {
-      "size": 3038089,
-      "bytes": 3038089,
-      "hash": "6fef33e5a8f4cb5303b40a41c8e22cb31575622b4b88dc8f29f7341da0a6a6e5",
+    "b81a08e8738ace85e5a2e15bd98a": {
+      "size": 778721,
+      "bytes": 778721,
+      "hash": "b81a08e8738ace85e5a2e15bd98ac26124cf10964427824ad064105f9f0ffe83",
       "gzip": false
     },
-    "3d4fbc33c2ff0f16c370287a9fed": {
-      "size": 9069120,
-      "bytes": 9069120,
-      "hash": "3d4fbc33c2ff0f16c370287a9fedcdcb0067490d758edd175cedb8bbeb696d2a",
+    "0cb107cfae681ddd8f055c532026": {
+      "size": 8798343,
+      "bytes": 8798343,
+      "hash": "0cb107cfae681ddd8f055c532026c198f2bb2467ed2dbc40ff4d15f4588873ac",
       "gzip": false
     },
     "0e131543555248cbe0e35538bcbd": {
@@ -1582,16 +1624,70 @@
     }
   },
   "parts": {
-    "npc/671f051bff01374345454f26.bin": {
-      "size": 3093484,
-      "hash": "671f051bff01374345454f261027a7b1fa0090a41dbd49d17cb0aca3dfb66e26",
-      "key": "671f051bff01374345454f261027",
+    "npc/29b93d0479b1446cc9b0830b.bin": {
+      "size": 412795,
+      "hash": "29b93d0479b1446cc9b0830b6ab00021315e833ed2ceecc320f4fca799ac1a7b",
+      "key": "987f06ee5922de0b4180a7bffbcd",
       "offset": 0
     },
-    "npc/98d7ee348c64b8dff6499a0d.bin": {
-      "size": 10358778,
-      "hash": "98d7ee348c64b8dff6499a0d43903be061e9236b37812386127f091d11114b3f",
-      "key": "98d7ee348c64b8dff6499a0d4390",
+    "npc/4b07ea2dd4b233639fb2fd7a.bin": {
+      "size": 338623,
+      "hash": "4b07ea2dd4b233639fb2fd7af773b6c4e762bbbacdfbe9d87623de1f35e22a96",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 412795
+    },
+    "npc/5d85017ab880c5145f95beb4.bin": {
+      "size": 157869,
+      "hash": "5d85017ab880c5145f95beb447380d7248a0b3fea9d5b8544b2d65582ea3e63c",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 751418
+    },
+    "npc/02f8264fcc83bf3bd0ed0861.bin": {
+      "size": 621704,
+      "hash": "02f8264fcc83bf3bd0ed0861b9ea839f3290f78278281c97990902346379a432",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 909287
+    },
+    "npc/f03bebc00015aea72a84353a.bin": {
+      "size": 1611930,
+      "hash": "f03bebc00015aea72a84353abc91d7ca27ea186f18607855ddc992b128a9cc1d",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 1530991
+    },
+    "npc/d5cc288241623522efda0c79.bin": {
+      "size": 623794,
+      "hash": "d5cc288241623522efda0c796a2300509217f64ccfc589a0796dc15146bbd614",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 3142921
+    },
+    "npc/d32dd9da0b92408bd37385b8.bin": {
+      "size": 669774,
+      "hash": "d32dd9da0b92408bd37385b88b96e2c1a67a64d11bb000d3e523ccc319460180",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 3766715
+    },
+    "npc/f5061071a348babc3e42e394.bin": {
+      "size": 125193,
+      "hash": "f5061071a348babc3e42e394e41d4775de74140d9a477a0e922a77ecf56fd6ff",
+      "key": "987f06ee5922de0b4180a7bffbcd",
+      "offset": 4436489
+    },
+    "npc/d59a750ae9e003c1df5c6981.bin": {
+      "size": 1134608,
+      "hash": "d59a750ae9e003c1df5c6981bdc83474d023dfd2accfc9b8028b86dce1c623ed",
+      "key": "e8483413e9b3cde14829f8de749d",
+      "offset": 0
+    },
+    "npc/ce6c30c5ab371c48997c2cb1.bin": {
+      "size": 153480,
+      "hash": "ce6c30c5ab371c48997c2cb1be945d39c56cbfa28bc629cd59a05c0ec6696bee",
+      "key": "e8483413e9b3cde14829f8de749d",
+      "offset": 1134608
+    },
+    "npc/6e78dd363704c1f588e6622d.bin": {
+      "size": 7660117,
+      "hash": "6e78dd363704c1f588e6622d14d11a9954cbb8a391dd6cca8bbe16f7a16394fd",
+      "key": "6e78dd363704c1f588e6622d14d1",
       "offset": 0
     },
     "npc/ba7c2850b8ae0198c271d6d4.bin": {
@@ -1657,14 +1753,98 @@
     "npc/9eb19ce4997c2af4451eecfc.bin": {
       "size": 1861018,
       "hash": "9eb19ce4997c2af4451eecfc8aa636139b20efd11b694344f665d9b3a1a91498",
-      "key": "1548917cf273ba2b2b94326b7a35",
+      "key": "649beb070dc0d82b0d8c474bf512",
+      "offset": 0
+    },
+    "npc/31f869e55f34b88f0836bf37.bin": {
+      "size": 311140,
+      "hash": "31f869e55f34b88f0836bf37bf90b2207837b1c13972d75f65bb3729a964e842",
+      "key": "649beb070dc0d82b0d8c474bf512",
+      "offset": 1861018
+    },
+    "npc/abc6b3f34d09070c34b897e7.bin": {
+      "size": 1219091,
+      "hash": "abc6b3f34d09070c34b897e7475027b6bfc04c465c7e0685c2217882e2dc4b5d",
+      "key": "649beb070dc0d82b0d8c474bf512",
+      "offset": 2172158
+    },
+    "npc/3cc3826db9cbc179e7fdb5d9.bin": {
+      "size": 744083,
+      "hash": "3cc3826db9cbc179e7fdb5d99f59afb93d0f2b0441c7bef5fd0a1a8a34cf565a",
+      "key": "649beb070dc0d82b0d8c474bf512",
+      "offset": 3391249
+    },
+    "npc/b8c57ebcef3cb3ab7cd6f956.bin": {
+      "size": 376350,
+      "hash": "b8c57ebcef3cb3ab7cd6f956daabe180e79d735b6074812f4de17e927b822e54",
+      "key": "649beb070dc0d82b0d8c474bf512",
+      "offset": 4135332
+    },
+    "npc/3c489ae6deac1597653ace6e.bin": {
+      "size": 384232,
+      "hash": "3c489ae6deac1597653ace6edb5103fe3907899330f35c05107487b3049fc9bc",
+      "key": "649beb070dc0d82b0d8c474bf512",
+      "offset": 4511682
+    },
+    "npc/0a090971d028152d2dd2978a.bin": {
+      "size": 5055840,
+      "hash": "0a090971d028152d2dd2978a87d742a06cbae92b627e6f85a48475fe68168c52",
+      "key": "0a090971d028152d2dd2978a87d7",
       "offset": 0
     },
     "npc/bac9bec78bd4dab66ba120f1.bin": {
       "size": 1754885,
       "hash": "bac9bec78bd4dab66ba120f1078cc76576950a10397b1bae314378324096e79f",
-      "key": "1548917cf273ba2b2b94326b7a35",
-      "offset": 1861018
+      "key": "23a1ebf595c1e361a3e23a25c689",
+      "offset": 0
+    },
+    "npc/28bce9ee1c16e191c9bf5b7e.bin": {
+      "size": 187702,
+      "hash": "28bce9ee1c16e191c9bf5b7e36dd1fecdcdfc3414c5e5a4a8616272c090100e0",
+      "key": "23a1ebf595c1e361a3e23a25c689",
+      "offset": 1754885
+    },
+    "npc/b614042350b9e2a08ce7ae01.bin": {
+      "size": 1701275,
+      "hash": "b614042350b9e2a08ce7ae01d5ee267e171e73a48e5cad5d83c3c1399172d006",
+      "key": "23a1ebf595c1e361a3e23a25c689",
+      "offset": 1942587
+    },
+    "npc/e83a29a341b4e82e401db647.bin": {
+      "size": 370391,
+      "hash": "e83a29a341b4e82e401db647d9ee996721fb448e11062f6cba7b52656a912e33",
+      "key": "23a1ebf595c1e361a3e23a25c689",
+      "offset": 3643862
+    },
+    "npc/3af205059769a982800d63bd.bin": {
+      "size": 272298,
+      "hash": "3af205059769a982800d63bde16010cbcef1ae7677b69dd2b89c5c067730ae18",
+      "key": "23a1ebf595c1e361a3e23a25c689",
+      "offset": 4014253
+    },
+    "npc/5ac90b8c2bce404b2f9d142a.bin": {
+      "size": 6105269,
+      "hash": "5ac90b8c2bce404b2f9d142a8347d45a6e642d3591de4bf98eed836ce278c819",
+      "key": "5ac90b8c2bce404b2f9d142a8347",
+      "offset": 0
+    },
+    "npc/f51dc545530c1f4f30bbd61b.bin": {
+      "size": 6133402,
+      "hash": "f51dc545530c1f4f30bbd61b96bdf846f437453b4dc782a9eff309b3b88b06c4",
+      "key": "f51dc545530c1f4f30bbd61b96bd",
+      "offset": 0
+    },
+    "npc/0656067968579f2a296f3043.bin": {
+      "size": 7228852,
+      "hash": "0656067968579f2a296f3043750e3520a8dcb157ebf72f78a219cc95b2a28b25",
+      "key": "0656067968579f2a296f3043750e",
+      "offset": 0
+    },
+    "npc/7a57f772da0ba0c1086d59ad.bin": {
+      "size": 6669603,
+      "hash": "7a57f772da0ba0c1086d59adc65711dedfea5dcf190fd1f18f6e9f6e61650a36",
+      "key": "7a57f772da0ba0c1086d59adc657",
+      "offset": 0
     },
     "npc/b06d13056c1276a4f232a76f.bin": {
       "size": 10157722,
@@ -1672,34 +1852,16 @@
       "key": "b06d13056c1276a4f232a76fcde2",
       "offset": 0
     },
-    "npc/28bce9ee1c16e191c9bf5b7e.bin": {
-      "size": 187702,
-      "hash": "28bce9ee1c16e191c9bf5b7e36dd1fecdcdfc3414c5e5a4a8616272c090100e0",
-      "key": "6fef33e5a8f4cb5303b40a41c8e2",
-      "offset": 0
-    },
-    "npc/b614042350b9e2a08ce7ae01.bin": {
-      "size": 1701275,
-      "hash": "b614042350b9e2a08ce7ae01d5ee267e171e73a48e5cad5d83c3c1399172d006",
-      "key": "6fef33e5a8f4cb5303b40a41c8e2",
-      "offset": 187702
-    },
-    "npc/e83a29a341b4e82e401db647.bin": {
-      "size": 370391,
-      "hash": "e83a29a341b4e82e401db647d9ee996721fb448e11062f6cba7b52656a912e33",
-      "key": "6fef33e5a8f4cb5303b40a41c8e2",
-      "offset": 1888977
-    },
     "npc/b81a08e8738ace85e5a2e15b.bin": {
       "size": 778721,
       "hash": "b81a08e8738ace85e5a2e15bd98ac26124cf10964427824ad064105f9f0ffe83",
-      "key": "6fef33e5a8f4cb5303b40a41c8e2",
-      "offset": 2259368
+      "key": "b81a08e8738ace85e5a2e15bd98a",
+      "offset": 0
     },
-    "npc/3d4fbc33c2ff0f16c370287a.bin": {
-      "size": 9069120,
-      "hash": "3d4fbc33c2ff0f16c370287a9fedcdcb0067490d758edd175cedb8bbeb696d2a",
-      "key": "3d4fbc33c2ff0f16c370287a9fed",
+    "npc/0cb107cfae681ddd8f055c53.bin": {
+      "size": 8798343,
+      "hash": "0cb107cfae681ddd8f055c532026c198f2bb2467ed2dbc40ff4d15f4588873ac",
+      "key": "0cb107cfae681ddd8f055c532026",
       "offset": 0
     },
     "npc/0e131543555248cbe0e35538.bin": {
@@ -1810,17 +1972,55 @@
       "hash": "0665e95228802ca1028a1bd259c8543a4384612928eac3aa3a26d7d239c79271",
       "size": 4357512,
       "files": [
-        "npc/671f051bff01374345454f26.bin"
+        "npc/f03bebc00015aea72a84353a.bin"
       ],
-      "parts": []
+      "parts": [
+        [
+          852556,
+          "npc/29b93d0479b1446cc9b0830b.bin"
+        ],
+        [
+          1265352,
+          "npc/4b07ea2dd4b233639fb2fd7a.bin"
+        ],
+        [
+          1993360,
+          "npc/5d85017ab880c5145f95beb4.bin"
+        ],
+        [
+          2960500,
+          "npc/02f8264fcc83bf3bd0ed0861.bin"
+        ]
+      ]
     },
     "npc/kaguya.glb": {
       "hash": "40a56054aeabc494cd5787ea57dd2f9a07af93a7bd1c7271e0c44238ceb08843",
       "size": 13897136,
       "files": [
-        "npc/98d7ee348c64b8dff6499a0d.bin"
+        "npc/6e78dd363704c1f588e6622d.bin"
       ],
-      "parts": []
+      "parts": [
+        [
+          123288,
+          "npc/d5cc288241623522efda0c79.bin"
+        ],
+        [
+          747084,
+          "npc/d32dd9da0b92408bd37385b8.bin"
+        ],
+        [
+          2641028,
+          "npc/f5061071a348babc3e42e394.bin"
+        ],
+        [
+          4037556,
+          "npc/d59a750ae9e003c1df5c6981.bin"
+        ],
+        [
+          13052556,
+          "npc/ce6c30c5ab371c48997c2cb1.bin"
+        ]
+      ]
     },
     "npc/airi.glb": {
       "hash": "a380af5692350e13811015ab2bcdbf754e6779ee36e4e8f985ce0e2e22e9c94a",
@@ -1876,6 +2076,35 @@
         ]
       ]
     },
+    "npc/shinano.glb": {
+      "hash": "212fe70e775f5bfb1f91846e793693f57a3a00aa4d8453fe6e17bca79ba95712",
+      "size": 10097880,
+      "files": [
+        "npc/0a090971d028152d2dd2978a.bin"
+      ],
+      "parts": [
+        [
+          1111800,
+          "npc/31f869e55f34b88f0836bf37.bin"
+        ],
+        [
+          1521028,
+          "npc/abc6b3f34d09070c34b897e7.bin"
+        ],
+        [
+          3232060,
+          "npc/3cc3826db9cbc179e7fdb5d9.bin"
+        ],
+        [
+          4789696,
+          "npc/b8c57ebcef3cb3ab7cd6f956.bin"
+        ],
+        [
+          5520416,
+          "npc/3c489ae6deac1597653ace6e.bin"
+        ]
+      ]
+    },
     "npc/eyo-winter.glb": {
       "hash": "59618d9441b9eb6213c804f449bd1f8d7844465002956689923d5a13d9b74a34",
       "size": 4218756,
@@ -1898,6 +2127,170 @@
         [
           2054020,
           "npc/66258ff2aa42a8ec9f2469ba.bin"
+        ]
+      ]
+    },
+    "npc/eyo-royal.glb": {
+      "hash": "e8562503c9a510b9a87d8e51ec5af6bcc7c513564f791d07e65a75cc420c717c",
+      "size": 15575212,
+      "files": [
+        "npc/5ac90b8c2bce404b2f9d142a.bin"
+      ],
+      "parts": [
+        [
+          368240,
+          "npc/ef7dc97f2876b524a56748c8.bin"
+        ],
+        [
+          1024156,
+          "npc/3343b7b87164851a45fe24e0.bin"
+        ],
+        [
+          1517900,
+          "npc/66258ff2aa42a8ec9f2469ba.bin"
+        ],
+        [
+          2059252,
+          "npc/28bce9ee1c16e191c9bf5b7e.bin"
+        ],
+        [
+          2536916,
+          "npc/b614042350b9e2a08ce7ae01.bin"
+        ],
+        [
+          4889920,
+          "npc/e83a29a341b4e82e401db647.bin"
+        ],
+        [
+          15125660,
+          "npc/3af205059769a982800d63bd.bin"
+        ]
+      ]
+    },
+    "npc/rushina-royal.glb": {
+      "hash": "811d245387c01bfbf6335606176c592f900e39b114c9f993da6cea20877e2f1d",
+      "size": 16236016,
+      "files": [
+        "npc/f51dc545530c1f4f30bbd61b.bin"
+      ],
+      "parts": [
+        [
+          244712,
+          "npc/29b93d0479b1446cc9b0830b.bin"
+        ],
+        [
+          843008,
+          "npc/4b07ea2dd4b233639fb2fd7a.bin"
+        ],
+        [
+          1491312,
+          "npc/5d85017ab880c5145f95beb4.bin"
+        ],
+        [
+          1916396,
+          "npc/02f8264fcc83bf3bd0ed0861.bin"
+        ],
+        [
+          2641980,
+          "npc/28bce9ee1c16e191c9bf5b7e.bin"
+        ],
+        [
+          3142640,
+          "npc/b614042350b9e2a08ce7ae01.bin"
+        ],
+        [
+          5495644,
+          "npc/e83a29a341b4e82e401db647.bin"
+        ],
+        [
+          15786464,
+          "npc/3af205059769a982800d63bd.bin"
+        ]
+      ]
+    },
+    "npc/kaguya-royal.glb": {
+      "hash": "3161a615046cdffd73bcf51bfc39c8ca9a963825d567993e752248fade88a9df",
+      "size": 18934240,
+      "files": [
+        "npc/0656067968579f2a296f3043.bin"
+      ],
+      "parts": [
+        [
+          497324,
+          "npc/d5cc288241623522efda0c79.bin"
+        ],
+        [
+          1609792,
+          "npc/d32dd9da0b92408bd37385b8.bin"
+        ],
+        [
+          3029140,
+          "npc/f5061071a348babc3e42e394.bin"
+        ],
+        [
+          4272308,
+          "npc/d59a750ae9e003c1df5c6981.bin"
+        ],
+        [
+          6089596,
+          "npc/ce6c30c5ab371c48997c2cb1.bin"
+        ],
+        [
+          6478436,
+          "npc/28bce9ee1c16e191c9bf5b7e.bin"
+        ],
+        [
+          6947040,
+          "npc/b614042350b9e2a08ce7ae01.bin"
+        ],
+        [
+          9300044,
+          "npc/e83a29a341b4e82e401db647.bin"
+        ]
+      ]
+    },
+    "npc/shinano-royal.glb": {
+      "hash": "e979def45b75ba436529b8b731b1c92bb0e0c203ad3edb73ef275cd8c35a5986",
+      "size": 18868912,
+      "files": [
+        "npc/7a57f772da0ba0c1086d59ad.bin"
+      ],
+      "parts": [
+        [
+          469760,
+          "npc/31f869e55f34b88f0836bf37.bin"
+        ],
+        [
+          878988,
+          "npc/abc6b3f34d09070c34b897e7.bin"
+        ],
+        [
+          2590020,
+          "npc/3cc3826db9cbc179e7fdb5d9.bin"
+        ],
+        [
+          4147656,
+          "npc/b8c57ebcef3cb3ab7cd6f956.bin"
+        ],
+        [
+          4878376,
+          "npc/3c489ae6deac1597653ace6e.bin"
+        ],
+        [
+          5262608,
+          "npc/28bce9ee1c16e191c9bf5b7e.bin"
+        ],
+        [
+          5727248,
+          "npc/b614042350b9e2a08ce7ae01.bin"
+        ],
+        [
+          8096748,
+          "npc/e83a29a341b4e82e401db647.bin"
+        ],
+        [
+          18419360,
+          "npc/3af205059769a982800d63bd.bin"
         ]
       ]
     },
@@ -1926,7 +2319,7 @@
       "hash": "4fc82d1c4b40cd21aeffb1d990eb5e39b7f57e52a835a1cda863dd208bdf5e36",
       "size": 27037428,
       "files": [
-        "npc/3d4fbc33c2ff0f16c370287a.bin"
+        "npc/0cb107cfae681ddd8f055c53.bin"
       ],
       "parts": [
         [
@@ -1944,6 +2337,10 @@
         [
           20086840,
           "npc/b81a08e8738ace85e5a2e15b.bin"
+        ],
+        [
+          22092564,
+          "npc/3af205059769a982800d63bd.bin"
         ],
         [
           22585060,
