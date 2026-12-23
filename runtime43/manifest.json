@@ -258,28 +258,28 @@
       "hash": "10638f748acef483a26fe644883c8212ef65bcdd9cd1a4fd2513248f2210afbb",
       "gzip": false
     },
-    "9ee99bffef8f1736f0906a614859": {
+    "52b72314d48a932d2c1669fdd32c": {
       "size": 12582912,
       "bytes": 12582912,
-      "hash": "9ee99bffef8f1736f0906a614859d2b7590b952384144e4a74dc48052267f127",
+      "hash": "52b72314d48a932d2c1669fdd32c52b08f58d7238cb092f7fc2b34429bf0e87b",
       "gzip": false
     },
-    "7e625cc12c3da519af3b8eb8077c": {
+    "330db0d319df876f3927f8bf36c3": {
       "size": 12582912,
       "bytes": 12582912,
-      "hash": "7e625cc12c3da519af3b8eb8077c3603669d3b57e5f235877fc023dbeda1a6fb",
+      "hash": "330db0d319df876f3927f8bf36c3e07ee3760ee941c6288af3d9f6a80a14e6a3",
       "gzip": false
     },
-    "fe37e50b830f416e4ed8b1245708": {
-      "size": 7529089,
-      "bytes": 7529089,
-      "hash": "fe37e50b830f416e4ed8b1245708c29cd3f1f561ff231088c5c706b639c44c80",
+    "960c924826a8cdb36144cffbceca": {
+      "size": 7530348,
+      "bytes": 7530348,
+      "hash": "960c924826a8cdb36144cffbceca13a20514001246921579ff251a669af54b97",
       "gzip": false
     },
-    "e683357a407e0189c230f9ef8485": {
-      "size": 8145430,
-      "bytes": 8145430,
-      "hash": "e683357a407e0189c230f9ef84859d3608385f8370cec56343ca4a77413932bf",
+    "c0ea4fbe146eb92916a155ed4ae4": {
+      "size": 8145349,
+      "bytes": 8145349,
+      "hash": "c0ea4fbe146eb92916a155ed4ae4fbba468d09a218efe42afa64955eff134e7f",
       "gzip": false
     },
     "712e89154102e5d3f39c4ffa07c3": {
@@ -1780,28 +1780,28 @@
       "key": "10638f748acef483a26fe644883c",
       "offset": 3397777
     },
-    "npc/9ee99bffef8f1736f0906a61.bin": {
+    "npc/52b72314d48a932d2c1669fd.bin": {
       "size": 12582912,
-      "hash": "9ee99bffef8f1736f0906a614859d2b7590b952384144e4a74dc48052267f127",
-      "key": "9ee99bffef8f1736f0906a614859",
+      "hash": "52b72314d48a932d2c1669fdd32c52b08f58d7238cb092f7fc2b34429bf0e87b",
+      "key": "52b72314d48a932d2c1669fdd32c",
       "offset": 0
     },
-    "npc/7e625cc12c3da519af3b8eb8.bin": {
+    "npc/330db0d319df876f3927f8bf.bin": {
       "size": 12582912,
-      "hash": "7e625cc12c3da519af3b8eb8077c3603669d3b57e5f235877fc023dbeda1a6fb",
-      "key": "7e625cc12c3da519af3b8eb8077c",
+      "hash": "330db0d319df876f3927f8bf36c3e07ee3760ee941c6288af3d9f6a80a14e6a3",
+      "key": "330db0d319df876f3927f8bf36c3",
       "offset": 0
     },
-    "npc/fe37e50b830f416e4ed8b124.bin": {
-      "size": 7529089,
-      "hash": "fe37e50b830f416e4ed8b1245708c29cd3f1f561ff231088c5c706b639c44c80",
-      "key": "fe37e50b830f416e4ed8b1245708",
+    "npc/960c924826a8cdb36144cffb.bin": {
+      "size": 7530348,
+      "hash": "960c924826a8cdb36144cffbceca13a20514001246921579ff251a669af54b97",
+      "key": "960c924826a8cdb36144cffbceca",
       "offset": 0
     },
-    "npc/e683357a407e0189c230f9ef.bin": {
-      "size": 8145430,
-      "hash": "e683357a407e0189c230f9ef84859d3608385f8370cec56343ca4a77413932bf",
-      "key": "e683357a407e0189c230f9ef8485",
+    "npc/c0ea4fbe146eb92916a155ed.bin": {
+      "size": 8145349,
+      "hash": "c0ea4fbe146eb92916a155ed4ae4fbba468d09a218efe42afa64955eff134e7f",
+      "key": "c0ea4fbe146eb92916a155ed4ae4",
       "offset": 0
     }
   },
@@ -2021,101 +2021,101 @@
       ]
     },
     "npc/halgakos-study.glb": {
-      "hash": "cf361fcab68273ea8d1b1dfb1711fe8afd9bb598178e554e828a0d603c786879",
-      "size": 52698208,
+      "hash": "22e0f9efeffe11e2d52c429875cf08ca74033e115ce0039d0f3db317097ed77a",
+      "size": 52698268,
       "files": [
-        "npc/9ee99bffef8f1736f0906a61.bin",
-        "npc/7e625cc12c3da519af3b8eb8.bin",
-        "npc/fe37e50b830f416e4ed8b124.bin"
+        "npc/52b72314d48a932d2c1669fd.bin",
+        "npc/330db0d319df876f3927f8bf.bin",
+        "npc/960c924826a8cdb36144cffb.bin"
       ],
       "parts": [
         [
-          147100,
+          147160,
           "npc/931ad82131b6e0ee2b902928.bin"
         ],
         [
-          2740912,
+          2740972,
           "npc/ec972fc11de693bb9fa37e6e.bin"
         ],
         [
-          5096356,
+          5096416,
           "npc/8becf2e58e552288c2e6b195.bin"
         ],
         [
-          44720572,
+          44720632,
           "npc/2c64ba856937bfdd6da2d301.bin"
         ],
         [
-          46664272,
+          46664332,
           "npc/038d1f3a5e4e6927c01cb5ab.bin"
         ],
         [
-          48947356,
+          48947416,
           "npc/1e4f7829b836bb1e0599df38.bin"
         ],
         [
-          50774628,
+          50774688,
           "npc/8f999feeb6b2c53474f454b8.bin"
         ],
         [
-          51278632,
+          51278692,
           "npc/9a848d7ada03be72715cf2be.bin"
         ]
       ]
     },
     "npc/halgakos-royal.glb": {
-      "hash": "f2b00fce7c25347af18e031c1e8a435ef353730ef37e736f97abae4f0763ad7b",
-      "size": 27408972,
+      "hash": "5ae21a54cd7e99cac95f09ce76a898ed4c44c8420e7270faffc5cf3030300c9d",
+      "size": 27409032,
       "files": [
-        "npc/e683357a407e0189c230f9ef.bin"
+        "npc/c0ea4fbe146eb92916a155ed.bin"
       ],
       "parts": [
         [
-          248676,
+          248736,
           "npc/931ad82131b6e0ee2b902928.bin"
         ],
         [
-          2842488,
+          2842548,
           "npc/ec972fc11de693bb9fa37e6e.bin"
         ],
         [
-          5197932,
+          5197992,
           "npc/8becf2e58e552288c2e6b195.bin"
         ],
         [
-          5534268,
+          5534328,
           "npc/038d1f3a5e4e6927c01cb5ab.bin"
         ],
         [
-          7817352,
+          7817412,
           "npc/1e4f7829b836bb1e0599df38.bin"
         ],
         [
-          9644624,
+          9644684,
           "npc/8f999feeb6b2c53474f454b8.bin"
         ],
         [
-          10148628,
+          10148688,
           "npc/9a848d7ada03be72715cf2be.bin"
         ],
         [
-          10563248,
+          10563308,
           "npc/2c64ba856937bfdd6da2d301.bin"
         ],
         [
-          11795112,
+          11795172,
           "npc/28bce9ee1c16e191c9bf5b7e.bin"
         ],
         [
-          12520036,
+          12520096,
           "npc/b614042350b9e2a08ce7ae01.bin"
         ],
         [
-          18505792,
+          18505852,
           "npc/b81a08e8738ace85e5a2e15b.bin"
         ],
         [
-          20273868,
+          20273928,
           "npc/e83a29a341b4e82e401db647.bin"
         ]
       ]
