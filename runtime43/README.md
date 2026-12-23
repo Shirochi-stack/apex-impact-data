@@ -1,0 +1,1 @@
+Game runtime data for Apex Impact. The game verifies the SHA-256 fingerprint of each decoded asset. Content remains subject to its respective licenses. No permission to redistribute or resell is granted.
