@@ -5,26 +5,29 @@ Lilith • playable model adapted from Shinano by ぽんでろ / Ponderogen
 https://ponderogen.booth.pm/items/6106863
 Melty Long Wave Twin Tails by J & J STUDIO • white edition
 https://booth.pm/en/items/8695203
-ATTITUDE • The Royal Bunny by Libero Boutique, Shinano fitting
+ATTITUDE • The Royal Bunny by Libero Boutique, Shinano, Airi, Sio, Manuka and Chocolat fittings
 https://liberoboutique.booth.pm/items/7635325
 Player rig, shader and motion adaptation for Apex Impact. The original artists retain their rights.
 The game data is for in-game use only. No rights to redistribute or reuse these assets are granted.
-Halgakos adapted from the creator's Plus Calculator adult character rig.
-Rebuilt wing and tail roots, shoulder capelet and armature adjustments in Blender.
+
+ATTITUDE • The Royal Bunny by Libero Boutique
+https://booth.pm/en/items/7635325
+Adapted wardrobe with a shared adult game rig, ear fittings, 25 palettes, clothing
+weights, animated accessories, distance meshes and new game materials.
+The original BOOTH avatars and source purchase packages are not included.
+The residents and casino roles are fictional.
+Some residents use the full-resolution assets streamed from
+https://github.com/Shirochi-stack/apex-impact-data/tree/v26
+The compact rigs remain as network fallbacks.
+Halgakos • original character design. Rebuilt from Airi by Kyubi Closet with Shinano details, Melty Doll and Chloe by qukumu closet.
+City cast • Airi by Kyubi Closet, Shinano by ぽんでろ / Ponderogen, EYO by STUDIO JINGO, Rushina by なっふな堂 and Kaguya by IKUSIA.
+Wardrobe • CorsetDress by GRAYCE and ATTITUDE The Royal Bunny by Libero Boutique.
 
 Scarlet by V&R Studio • Bunny Outfit
 https://booth.pm/en/items/7503642
 Adapted from the user-supplied FBX, artwork and rig data for the Nova Royale
 character and paired animation. Game role and age are fictional.
 The original avatar files are not included.
-
-Rabbit Hole Miku, adapted from the user-supplied Blender model for Nova Royale.
-3D by Dani @dperiapsis • Design by @_CASTSTATION • Original by DECO*27
-https://protagonist.booth.pm/items/3637211
-Game adaptation includes a stage uniform, runtime skeleton, ear and hair motion,
-facial animation channels and a game-specific mesh format.
-VN3 license by Dani Periapsis. The original model is available from the creator.
-https://drive.google.com/file/d/14HO5yqyUJ7PoKXKA0Y1wx7gxBRZBd_dV/view
 
 Matina? by Duc (https://sketchfab.com/DUCCUTE)
 https://sketchfab.com/3d-models/matina-649dfca914f343b5a8957e5ed4af9398
@@ -50,17 +53,15 @@ This work is based on "Typical maid | Original work" (https://sketchfab.com/3d-m
 
 This work is based on "Telimia | Original work" (https://sketchfab.com/3d-models/telimia-original-work-e4819a25e9494ade847cc1f3eff97d0d) by Partaevil (https://sketchfab.com/Partaevil) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
 
-This work is based on "Anime girl | Samurai" (https://sketchfab.com/3d-models/anime-girl-samurai-820eb1b7e652493d9ae3ee5a16e6de6a) by SHORK (https://sketchfab.com/SHO4K) licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
-The mobile Samurai character uses a new skeleton, rest pose, joint weights, simplified geometry and optimized materials. The original posed sword remains in the figure exhibit.
 
 This work is based on "Anime girl | Deep" (https://sketchfab.com/3d-models/anime-girl-deep-45941dc47a6a410c9b787ae6f895be17) by SHORK (https://sketchfab.com/SHO4K) licensed under CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
 
-Autumn, Saelvira from Girl in spaceship, and Telimia have adapted skeletons, facial animation, skin weights, hair and garment movement. We removed scene props from the playable rigs. For the seven collectible exhibits we adapted the scale, framing, environment, materials, geometry and texture encoding. These adaptations retain their original credits above.
+Autumn and Telimia have adapted skeletons, facial animation, skin weights, hair and garment movement. We removed scene props from the playable rigs. For the six collectible exhibits we adapted the scale, framing, environment, materials, geometry and texture encoding. These adaptations retain their original credits above.
 
 VRoid Studio sample residents
 
-AvatarSample_A and AvatarSample_B by pixiv Inc. appear under VRoidPreset A to Z conditions of use (https://vroid.pixiv.help/hc/en-us/articles/4402394424089-VRoidPreset-A-Z). Converted for gameplay with compact textures, original outfits and facial controls. These two presets retain their own license.
+AvatarSample_B by pixiv Inc. appears under VRoidPreset A to Z conditions of use (https://vroid.pixiv.help/hc/en-us/articles/4402394424089-VRoidPreset-A-Z). Converted for gameplay with original PNG textures, facial controls and alternate outfit rigs. This preset retains its own license.
 Source archive https://github.com/madjin/vrm-samples/tree/master/vroid/stable
 
 Featured pedestrians
@@ -74,16 +75,13 @@ These models were sourced from the Creative Commons collection at https://mirror
 
 Other NPC models adapted from pixiv's VRoid Project samples.
 Original billboard illustrations created for APEX IMPACT with OpenAI Image Generation.
-Sendagaya Shino, Victoria Rubin, Darkness, Vita, HairSample_Female
+Sendagaya Shino, Darkness, HairSample_Female
 and Bibi. The VRM licenses allow editing and redistribution.
 Base_Female from pixiv's VRoid Project (CC0) is available at https://handy.moe/3d/
 Sendagaya Shibu from https://shapeweld.com/free-vrm-models/vroid-sendagaya-shibu
 Shibu's VRoid Hub terms are at https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=unnecessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow
 Original service costumes, hair, elf variants and stage uniforms made for this game.
 Original ensembles include Jade Opera, Sun Court, Midnight Aria, Rose Festival, Royal Duelist and Snow Bell.
-Lilith at Atlas and chibi Halgakos at Paradox use two original Calculator APP models.
-Both characters have their own mesh, textures and skeleton from the supplied Blender projects.
-The game adds repaired skin weights, wing and hair animation, reactive clothing and facial shaders.
 Gallery, character designs and world references from the creator's Halgakos Calculator,
 Plus Run, Crimson Vow and Page Brawl inspired the 2D street campaigns.
 The game uses converted meshes, recolored materials, custom accessories,
@@ -98,6 +96,10 @@ https://polyhaven.com/a/asphalt_02
 Kloofendal 48d Partly Cloudy (Pure Sky) from Poly Haven, CC0
 https://polyhaven.com/a/kloofendal_48d_partly_cloudy_puresky
 https://polyhaven.com/license
+Distant mountain relief derived from Geospatial Information Authority of Japan (GSI) elevation tiles.
+https://maps.gsi.go.jp/development/demtile.html
+https://maps.gsi.go.jp/help/use.html
+The game samples and compresses terrain heights for display and adapts them to the visibility range. The coastline parks and bridges are creative interpretations.
 Tokyo boundaries adapted from MLIT National Land Numerical Information N03, 2025.
 https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2025.html
 Land boundaries simplified and rasterized to 92 m cells with a land budget based on GSI January 2026.
@@ -107,7 +109,5 @@ https://github.com/dataofjapan/land
 https://www.gsi.go.jp/kankyochiri/gm_jpn.html
 Prefecture boundaries and capital positions projected onto a 92 m simulation grid with simplified outlines and the Tokyo district overlay. Roads, airfield layouts, terrain, businesses and venues are fictional.
 The original Plus Run gallery and English clips are from the creator's Calculator APP.
-The private cinema features Halgakos and Lilith. Idol edits with green screens were excluded.
 New evening scenes, city portraits, comic campaigns and boutique illustrations were made with OpenAI Image Generation.
-Original adult cast includes Halgakos, Lilith, Sera and Rin. All romantic scenes are fictional.
 See three-license.txt, barlow-license.txt and barlow-condensed-license.txt for other credits.
